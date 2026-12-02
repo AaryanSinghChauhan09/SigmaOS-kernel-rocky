@@ -1,0 +1,28 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-kernel-rocky"
+kind = "kernel"
+version = "5.14.0"
+format = "rpm-pkg"
+id = "sigmaos-kernel-rocky"
+license = "GPL-3.0-or-later"
+description = "Rocky Linux kernel meta-component for SigmaOS fallback compatibility."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["kernel"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "Component builds and functions correctly"
+next_milestone = "Integration with system profile"
+
+# ---
