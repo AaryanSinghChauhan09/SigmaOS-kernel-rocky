@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-rocky-maintenance
-description: Maintain SigmaOS-kernel-rocky (sigmaos): Rocky Linux kernel meta-component for SigmaOS fallback compatibility.
+description: "Maintain SigmaOS-kernel-rocky (sigmaos): Rocky Linux kernel meta-component for SigmaOS fallback compatibility."
 ---
 
 # SigmaOS-kernel-rocky Maintenance & Parity Skill
