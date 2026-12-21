@@ -1,6 +1,6 @@
 # SigmaOS-kernel-rocky Component Wiki
 
-Rocky Linux kernel meta-component for SigmaOS fallback compatibility.
+Rocky Linux kernel meta-component for SigmaOS fallback compatibility
 
 ## Overview
 
