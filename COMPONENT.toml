@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kernel-rocky"
+name = "SigmaOS-kernel-rocky"
 kind = "kernel"
 version = "5.14.0"
 format = "rpm-pkg"
