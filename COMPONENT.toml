@@ -8,9 +8,9 @@ kind = "kernel"
 version = "5.14.0"
 format = "rpm-pkg"
 id = "sigmaos-kernel-rocky"
-language = "shell"
+language = "rust"
 license = "GPL-3.0-or-later"
-description = "Rocky Linux kernel meta-component for SigmaOS fallback compatibility."
+description = "Rocky Linux kernel meta-component: dnf package plan, dracut modules, kernel cmdline"
 
 [component.metadata]
 category = "sigmaos"
@@ -18,12 +18,12 @@ branch = "main"
 docs = "github-wiki"
 
 [contract]
-provides = ["kernel"]
+provides = ["kernel", "rocky-kernel-profile", "dracut-plan", "kernel-cmdline"]
 depends_on = []
 
 [maturity]
-status = "Stable"
-test_evidence = "Component builds and functions correctly"
-next_milestone = "Integration with system profile"
+status = "Beta"
+test_evidence = "7 tests green; CLI e2e verified (demo/params/plan/modules/conf/packages/rt)"
+next_milestone = "kernel-rt install plan, UKI/bless-boot path, kpatch livepatch"
 
 # ---

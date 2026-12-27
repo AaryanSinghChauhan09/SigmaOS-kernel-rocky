@@ -1,0 +1,23 @@
+[package]
+name = "sigmaos-kernel-rocky"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-rocky"
+description = "Rocky kernel meta-component: dnf package plan, dracut modules, kernel cmdline"
+
+[lib]
+name = "sigmaos_kernel_rocky_lib"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "sigmaos-kernel-rocky"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
+
+[dev-dependencies]
+pretty_assertions = "1.4"
