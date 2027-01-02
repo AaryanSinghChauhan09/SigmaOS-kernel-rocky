@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-rocky
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-rocky — Development Plan
 - [kernel-rocky_Wiki](kernel-rocky_Wiki.md) — SigmaOS-kernel-rocky Component Wiki
 
 ## Fleet
